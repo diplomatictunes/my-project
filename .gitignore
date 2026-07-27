@@ -1,0 +1,93 @@
+# --------------------------------
+# Byte-compiled / optimized / DLL
+# --------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# --------------------------------
+# Distributions / packaging
+# --------------------------------
+dist/
+build/
+*.egg-info/
+*.egg
+*.whl
+*.tar.gz
+
+# --------------------------------
+# Virtual environments
+# --------------------------------
+venv/
+.venv/
+env/
+.env/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# --------------------------------
+# IDE & Editor
+# --------------------------------
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# --------------------------------
+# Environment & secrets
+# --------------------------------
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+credentials.json
+
+# --------------------------------
+# Node
+# --------------------------------
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# --------------------------------
+# Docker
+# --------------------------------
+docker-compose.override.yml
+
+# --------------------------------
+# Testing & Coverage
+# --------------------------------
+.coverage
+htmlcov/
+.pytest_cache/
+.tox/
+*.cover
+
+# --------------------------------
+# OS files
+# --------------------------------
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# --------------------------------
+# Logs
+# --------------------------------
+*.log
+logs/
+
+# --------------------------------
+# Temporary files
+# --------------------------------
+tmp/
+temp/
+*.tmp
